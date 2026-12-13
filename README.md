@@ -1,10 +1,31 @@
-# Auto Dark Mode
+<div align="center">
 
-Auto Dark Mode switches Omarchy between a chosen light and dark theme using
-the local Sun angle. It runs entirely inside the Omarchy shell and performs
-the astronomical calculation locally; coordinates are never sent anywhere.
+<img src="icon.svg" alt="Auto Dark Mode" width="76" height="76">
 
-![Auto Dark Mode settings](preview.png)
+# Auto Dark Mode for Omarchy
+
+**Automatically switch Omarchy between your chosen light and dark themes using the local Sun elevation angle — 100% offline inside the Omarchy shell.**
+
+[![Tests](https://github.com/digitalfrost84/omarchy-auto-dark-mode-plugin/actions/workflows/test.yml/badge.svg)](https://github.com/digitalfrost84/omarchy-auto-dark-mode-plugin/actions/workflows/test.yml)
+[![Platform](https://img.shields.io/badge/Omarchy-QML%20Plugin-41CD52?logo=qt&logoColor=white)](#install)
+[![Privacy](https://img.shields.io/badge/Telemetry-Zero%20%2F%20Local%20Math-111111)](#privacy-and-dependencies)
+[![License: MIT](https://img.shields.io/badge/License-MIT-blue.svg)](LICENSE)
+
+[Preview](#preview) · [Install](#install) · [Configure](#configure) · [Privacy](#privacy-and-dependencies) · [Remove](#remove) · [Development](#development)
+
+*Astronomical calculations run purely locally — your coordinates are never sent anywhere.*
+
+</div>
+
+---
+
+## Preview
+
+<p align="center">
+  <img src="preview.png" alt="Auto Dark Mode settings" width="520">
+</p>
+
+---
 
 ## Install
 
